@@ -1,0 +1,2 @@
+Welcome to the Community-Contributor-Spotlight wiki!
+### # Feedback Mechanism:> _Establish a system for collecting feedback from both spotlighted contributors and the community to continuously improve the program._
